@@ -1,0 +1,25 @@
+/* Elektronika do‘koni: texnik pasport uslubi: sovuq oq fon, elektr ko‘k va signal to‘q sariq, Red Hat shriftlari, xususiyatlar jadvali ko‘rinishidagi tanlov paneli. */
+:root{--bg:#f3f5f9;--surface:#fff;--ink:#141b2d;--muted:#526079;--line:#d7deea;--signal:#ff6a2b;--radius:8px;--btn-radius:8px;--display:"Red Hat Display",system-ui,sans-serif;--body:"Red Hat Text",system-ui,sans-serif}
+h1,h2{font-weight:900;letter-spacing:-.03em}h1{font-size:clamp(2.3rem,4.6vw,3.8rem);line-height:1.02}
+.top{border-bottom:1px solid var(--line)}.brand{font-weight:900}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(28px,5vw,60px);align-items:center;padding-block:clamp(36px,6vw,80px)}
+.hero-copy{display:grid;gap:20px}
+.spec{background:var(--ink);border-radius:18px;padding:10px;color:#e6ebf5;box-shadow:0 30px 60px -30px #2f5bff80}
+.tasks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:10px}
+.tasks button{min-height:48px;border:0;border-radius:10px;background:#ffffff12;color:#c5cfe2;font-weight:600}
+.tasks button[aria-pressed=true]{background:var(--accent);color:var(--on-accent)}
+.sheet{background:#fff;color:var(--ink);border-radius:12px;padding:clamp(20px,3vw,30px);display:grid;gap:18px;justify-items:start}
+.sheet h2{font-size:1.6rem}.sheet dl{width:100%;display:grid;gap:0}
+.sheet dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px dashed var(--line)}.sheet dt{font-size:1rem}.sheet dd{text-align:right}
+.sheet .sum{border-bottom:0;border-top:2px solid var(--ink);margin-top:4px}.sheet .sum dd{color:var(--signal);font:900 1.3rem var(--display)}
+.items{grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:14px}.group-title{font-size:1.4rem}
+.item{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-content:start}
+.item-main,.item-img{grid-column:1/-1}.item-name{font:700 1.2rem var(--display)}
+.item-meta{grid-column:1/-1;justify-self:start;background:#eef2ff;color:#1f3cc7;padding:3px 10px;border-radius:6px;font-weight:600;font-size:.9rem}
+.item-price{font:900 1.3rem var(--display);align-self:center}.item-link{align-self:center;justify-self:end;color:var(--accent)}
+.item:hover{border-color:var(--accent)}
+.perks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:2px solid var(--ink)}.perks div{padding:22px 20px 0 0}.perks h3{font-size:1.15rem;margin-bottom:6px}.perks p{color:var(--muted)}
+.visit{background:var(--ink);color:#fff}.visit dt{color:#a9b4ca}.visit a:not(.btn){color:#fff}.foot{background:#0b1020}
+.form{background:#fff;border-radius:14px;padding:clamp(20px,3vw,34px);border:1px solid var(--line)}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}.perks{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.tasks{grid-template-columns:1fr 1fr}.perks{grid-template-columns:minmax(0,1fr)}}

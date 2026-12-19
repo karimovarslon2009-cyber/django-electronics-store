@@ -1,5 +1,7 @@
 # Elektronika do‘koni
 
+[![Testlar](https://github.com/karimovarslon2009-cyber/django-electronics-store/actions/workflows/tests.yml/badge.svg)](https://github.com/karimovarslon2009-cyber/django-electronics-store/actions/workflows/tests.yml)
+
 *Telefon, noutbuk va aksessuarlar*
 
 Tayyor Django sayti: bosh sahifa, katalog, murojaat formasi va to‘liq admin panel. Barcha matn, narx, rasm va savol-javoblarni kod yozmasdan admin paneldan o‘zgartirish mumkin.
